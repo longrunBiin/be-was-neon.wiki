@@ -1,1 +1,2 @@
-Welcome to the be-was-neon wiki!
+2025 코드스쿼드 WAS 만들기 
+공부 내용 정리를 위한 위키입니다.
